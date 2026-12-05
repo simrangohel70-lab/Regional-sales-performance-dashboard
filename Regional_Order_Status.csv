@@ -1,0 +1,5 @@
+"region","total_orders","cancelled_orders","returned_orders","problem_order_percentage"
+"North",1306,167,142,23.66
+"East",1239,153,136,23.33
+"South",1261,157,125,22.36
+"West",1194,129,101,19.26
