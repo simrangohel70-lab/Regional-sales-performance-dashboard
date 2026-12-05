@@ -114,7 +114,10 @@ These slicers allow users to explore the data from different business perspectiv
 
 ## 📸 Dashboard Preview
 
-![Regional Sales Dashboard](dashboard.png)
+![Regional Sales Dashboard]
+
+ <img width="1161" height="647" alt="image" src="https://github.com/user-attachments/assets/8daa9522-a30c-442c-99e8-f55df0b64b0b" />
+
 
 *Add your Power BI dashboard screenshot as `dashboard.png` in your GitHub repository.*
 
@@ -133,8 +136,7 @@ The dashboard helps answer important business questions:
 
 Watch the complete project demonstration:
 
-🔗 **Project Demo:** <img width="1161" height="647" alt="image" src="https://github.com/user-attachments/assets/8daa9522-a30c-442c-99e8-f55df0b64b0b" />
-
+🔗 **Project Demo:**
 
 The video covers:
 - PostgreSQL database and SQL analysis.
